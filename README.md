@@ -1,5 +1,7 @@
 # 📊 Student Data Analysis
 
+**🔗 [Live demo](https://gsanika.github.io/student_data_analysis/)**
+
 > **Exploratory Data Analysis of Student Performance** — Comprehensive analysis of student academic metrics, identifying patterns, trends, and actionable insights across multiple subjects.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat-square&logo=python)
